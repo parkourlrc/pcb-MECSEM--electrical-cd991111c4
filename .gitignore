@@ -1,0 +1,13 @@
+**/*-backups
+**/*.bak
+
+**/.DS_Store
+**/.venv
+**/.claude/
+CLAUDE.md
+
+# LTSpice sim files
+**/*.raw
+
+# PSpice sim files
+**/*.csd

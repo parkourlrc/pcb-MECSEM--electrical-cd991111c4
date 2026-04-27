@@ -1,0 +1,302 @@
+(footprint "MS110-20S"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Laird Technologies 97-2002 EZ PEEL Shielding Cabinet One Piece SMD 25.40x25.40mm, http://cdn.lairdtech.com/home/brandworld/files/Board%20Level%20Shields%20Catalog%20Download.pdf")
+	(tags "Shielding Cabinet")
+	(property "Reference" "REF**"
+		(at 0 -13.78 0)
+		(layer "F.SilkS")
+		(uuid "6f969a0f-6aa6-424a-b871-bad42180fe1d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MS110-20S"
+		(at 0 7.8 0)
+		(layer "F.Fab")
+		(uuid "f63d7e55-31d8-48cf-823d-235cb155c8e9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "aae0899a-17f8-4550-b7b5-6c595cf95788")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "87a44641-10b5-4092-bfd3-50fb2bc3cee4")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -6.68 4.68)
+		(end -6.68 -4.68)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "43bf6c95-a43c-406f-85aa-d5d6946ff7d2")
+	)
+	(fp_line
+		(start -4.68 -6.68)
+		(end 4.68 -6.68)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "59cdd13f-4652-4c41-a101-c70c12337213")
+	)
+	(fp_line
+		(start -4.59 4.09)
+		(end -4.59 -4.09)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "6e108837-29d6-429d-969b-95dc7a9f069c")
+	)
+	(fp_line
+		(start -4.09 -4.59)
+		(end 4.09 -4.59)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "4db8184b-4530-4450-ae43-01fd2c89ce30")
+	)
+	(fp_line
+		(start 4.09 4.59)
+		(end -4.09 4.59)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "d486ac56-9469-4a4f-acab-133c01328e1e")
+	)
+	(fp_line
+		(start 4.59 -4.09)
+		(end 4.59 4.09)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "1d44c480-ca03-491f-a6a1-a90208c903e3")
+	)
+	(fp_line
+		(start 4.68 6.68)
+		(end -4.68 6.68)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "a30f5af5-1db2-4a44-9f6d-a83be03e7e44")
+	)
+	(fp_line
+		(start 6.68 -4.68)
+		(end 6.68 4.68)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "0e6ee4d9-17cd-401f-becb-1fb10b7a6062")
+	)
+	(fp_arc
+		(start -6.68 -4.68)
+		(mid -6.094214 -6.094214)
+		(end -4.68 -6.68)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "0f4fd6f8-144d-4a2e-b9a9-859cf693d7e7")
+	)
+	(fp_arc
+		(start -4.68 6.68)
+		(mid -6.094214 6.094214)
+		(end -6.68 4.68)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "858188c4-ed57-4352-bb1d-d0cde53bd140")
+	)
+	(fp_arc
+		(start -4.59 -4.09)
+		(mid -4.443553 -4.443553)
+		(end -4.09 -4.59)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "cceaa390-a25f-4480-9b7b-27c88d86a054")
+	)
+	(fp_arc
+		(start -4.09 4.59)
+		(mid -4.443553 4.443553)
+		(end -4.59 4.09)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "47b1db9a-8c3c-467c-8d0d-5eb3a5d17c33")
+	)
+	(fp_arc
+		(start 4.09 -4.59)
+		(mid 4.443553 -4.443553)
+		(end 4.59 -4.09)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "28b0335c-ca2e-49b5-89ae-d1032e6fce91")
+	)
+	(fp_arc
+		(start 4.59 4.09)
+		(mid 4.443553 4.443553)
+		(end 4.09 4.59)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "7a4403d2-88c0-4081-9044-5072ca6e9dce")
+	)
+	(fp_arc
+		(start 4.68 -6.68)
+		(mid 6.094214 -6.094214)
+		(end 6.68 -4.68)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "47c1c3b7-8aa8-41b5-ae60-d97d0a555940")
+	)
+	(fp_arc
+		(start 6.68 4.68)
+		(mid 6.094214 6.094214)
+		(end 4.68 6.68)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "a6fe0e5c-8b2a-4e26-89f6-75768906587b")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "502052fd-3126-42f4-8eb8-c82e6bb7b0b5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd custom
+		(at -5.304594 -5.304593)
+		(size 0.38 0.38)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_arc
+				(start -0.395406 0.954593)
+				(mid 0 -0.000001)
+				(end 0.954594 -0.395407)
+				(width 1.3)
+			)
+			(gr_line
+				(start 0.954594 -0.395407)
+				(end 9.654594 -0.395407)
+				(width 1.3)
+			)
+			(gr_arc
+				(start 9.654594 -0.395407)
+				(mid 10.609188 -0.000001)
+				(end 11.004594 0.954593)
+				(width 1.3)
+			)
+			(gr_line
+				(start 11.004594 0.954593)
+				(end 11.004594 9.654593)
+				(width 1.3)
+			)
+			(gr_arc
+				(start 11.004594 9.654593)
+				(mid 10.609188 10.609187)
+				(end 9.654594 11.004593)
+				(width 1.3)
+			)
+			(gr_line
+				(start 9.654594 11.004593)
+				(end 0.954594 11.004593)
+				(width 1.3)
+			)
+			(gr_arc
+				(start 0.954594 11.004593)
+				(mid 0 10.609187)
+				(end -0.395406 9.654593)
+				(width 1.3)
+			)
+			(gr_line
+				(start -0.395406 9.654593)
+				(end -0.395406 0.954593)
+				(width 1.3)
+			)
+		)
+		(uuid "16b99366-4ae9-42d1-b0c0-a4a460606e16")
+	)
+	(embedded_fonts no)
+	(model "${FYDPLIB}/rf_shield/MS110-20S.step"
+		(offset
+			(xyz 0 0 6)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)

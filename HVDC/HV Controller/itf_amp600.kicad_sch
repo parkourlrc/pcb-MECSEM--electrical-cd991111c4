@@ -1,0 +1,48 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "fe00cb12-e81e-4572-90bf-dd6519dd78a0")
+	(paper "A4")
+	(title_block
+		(title "HV Controller")
+		(date "2025-11-09")
+		(rev "A")
+		(company "MECSEM")
+		(comment 1 "Cristian Bicheru")
+	)
+	(lib_symbols)
+	(hierarchical_label "SCLK"
+		(shape input)
+		(at 115.57 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4d5f52eb-38fb-4df6-a416-3cf6ab323682")
+	)
+	(hierarchical_label "DIN"
+		(shape input)
+		(at 115.57 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "92bcc68d-ccaa-4c45-9d22-8308d787d4bc")
+	)
+	(hierarchical_label "CS#"
+		(shape input)
+		(at 115.57 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9e5d86e5-3b33-4eb8-8f31-9cbf12184269")
+	)
+)

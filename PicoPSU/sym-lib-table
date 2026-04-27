@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "FYDPLIB")(type "KiCad")(uri "${KIPRJMOD}/../COTS/kicad-library/symbol/FYDPLIB.kicad_sym")(options "")(descr ""))
+)

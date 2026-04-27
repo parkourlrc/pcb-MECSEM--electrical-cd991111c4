@@ -1,0 +1,4 @@
+numpy
+matplotlib
+JLC2KiCadLib
+img2pdf

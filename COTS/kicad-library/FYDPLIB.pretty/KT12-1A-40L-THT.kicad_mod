@@ -1,0 +1,134 @@
+(footprint "KT12-1A-40L-THT"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "package for Standex Meder DIP reed relay series, see https://standexelectronics.com/wp-content/uploads/datasheet_reed_relay_DIP.pdf")
+	(tags "DIL DIP PDIP 2.54mm 7.62mm 300mil reed relay")
+	(property "Reference" "REF**"
+		(at 7 -17 0)
+		(layer "F.SilkS")
+		(uuid "7c83d575-0a97-4001-9721-ff7ac1455d85")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "KT12-1A-40L-THT"
+		(at 6 17 0)
+		(layer "F.Fab")
+		(uuid "90a09b6e-0072-404a-b81d-e958c6ca746e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a1552eb1-1cb6-4d45-b05e-b583d2a66a9c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c8683d84-d5be-4514-84f4-935dadc2003a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_rect
+		(start 1.5 -15)
+		(end 11.25 15)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "edd44e6c-8324-4d61-942d-169dcc232466")
+	)
+	(fp_rect
+		(start -1.5 -15.5)
+		(end 14 15.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "44fb2251-411e-44d1-a131-c81b65679129")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 6.5 19 0)
+		(layer "F.Fab")
+		(uuid "1b64ccdc-4747-4185-a984-57951f6028b3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 -13.97)
+		(size 1.7 1.7)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "872a0c31-7d6e-4d8e-87e9-cf55af05895e")
+	)
+	(pad "2" thru_hole circle
+		(at 12.7 -10.15)
+		(size 1.7 1.7)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7ae1e580-42bc-4240-aa09-c968ea9923ce")
+	)
+	(pad "3" thru_hole circle
+		(at 12.7 10.15)
+		(size 1.7 1.7)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "3399623c-c33b-4917-947e-1cb8189afc74")
+	)
+	(pad "4" thru_hole circle
+		(at 0 13.97)
+		(size 1.7 1.7)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "355065b4-6b4b-4ee3-985f-7b5b9e1bd468")
+	)
+	(embedded_fonts no)
+	(model "packages3d/KT12-1A-40L-THT.STEP"
+		(offset
+			(xyz 6.35 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 90)
+		)
+	)
+)

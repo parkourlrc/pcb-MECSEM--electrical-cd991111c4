@@ -1,0 +1,13 @@
+(version 1)
+(rule clearance_gnd_spi
+	(condition "A.NetClass == 'SPI_HS' && (B.NetName == 'GND' || B.NetName == '+3V3' || B.NetName == '+1V2')")
+	(constraint clearance (min 0.2mm))
+)
+(rule clearance_spi_pad
+	(condition "A.NetClass == 'SPI_HS' && A.Type == 'Pad'")
+	(constraint clearance (min 0.2mm))
+)
+(rule clearance_spi_fanout
+	(condition "A.intersectsArea('fanout')")
+	(constraint clearance (min 0.2mm))
+)

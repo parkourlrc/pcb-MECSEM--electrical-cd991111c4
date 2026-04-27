@@ -1,0 +1,204 @@
+(footprint "GDT_Bourns_2057"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 5 -4.25 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "b9d21982-ed32-4437-b136-d7a06fc79977")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "GDT_Bourns_2057"
+		(at 4.25 4 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "809e354e-8e86-4bf0-a1fb-18b18d8443ed")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c730e031-34ee-47f9-b4a0-47b899ad1cd2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e5a01cda-720a-435b-acee-bbb83fc68b6d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start 1.5 -3.5)
+		(end 8.5 3.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "2a664de1-2b13-4919-9f16-f6da6a08d09c")
+	)
+	(fp_line
+		(start 1.75 2.5)
+		(end 1.75 -2.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "5052c511-350e-4d38-a029-2761ba7d34b7")
+	)
+	(fp_line
+		(start 2.5 -3.25)
+		(end 7.5 -3.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "b49f0dd0-6277-415c-8532-c140a7ad84ba")
+	)
+	(fp_line
+		(start 7.5 3.25)
+		(end 2.5 3.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "59315f2e-9ee8-41b3-bc83-329d2f184d6f")
+	)
+	(fp_line
+		(start 8.25 -2.5)
+		(end 8.25 2.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "b0180b9a-e043-442e-82c5-1af7cf7c11c3")
+	)
+	(fp_arc
+		(start 1.75 -2.5)
+		(mid 1.96967 -3.03033)
+		(end 2.5 -3.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "5fee7b67-fa6e-4714-875e-86f431856f8e")
+	)
+	(fp_arc
+		(start 2.5 3.25)
+		(mid 1.96967 3.03033)
+		(end 1.75 2.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "94178ba1-8c83-406b-b47a-97ba5c8228b2")
+	)
+	(fp_arc
+		(start 7.5 -3.25)
+		(mid 8.03033 -3.03033)
+		(end 8.25 -2.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "dadb7011-362a-45f7-9cdb-42cf73eb83d5")
+	)
+	(fp_arc
+		(start 8.25 2.5)
+		(mid 8.03033 3.03033)
+		(end 7.5 3.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "f3a0cc40-b985-47ac-b3da-b7c419cdc4a0")
+	)
+	(fp_rect
+		(start 1.6 -3.4)
+		(end 8.4 3.4)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "5598302e-a035-4076-996f-39700be517c3")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 4.25 5.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "191d6cbc-2567-4f6a-99f8-da040b5b85eb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.25)
+		(uuid "fdef942d-5599-47f7-808d-90a1c723fc54")
+	)
+	(pad "3" thru_hole circle
+		(at 10 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5dcdab37-43d9-484f-b344-dea3b7a7211c")
+	)
+	(embedded_fonts no)
+	(model "packages3d/gdt/2057-xx-xx.STEP"
+		(offset
+			(xyz 5 0 0.75)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)

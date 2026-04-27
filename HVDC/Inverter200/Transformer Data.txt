@@ -1,0 +1,46 @@
+Transformer A
+Test Freq: 100 kHz
+
+Primary:
+Turns: 24
+Inductance: 5.963 mH
+Q: 46.8
+ESR: 79.7 ohm
+Capacitance: 423.5 pF
+DCR: 0.26 ohm
+
+Secondary:
+Turns: 84
+Inductance: 79.68 mH
+Q: 52.7
+ESR: 905 ohm
+Capacitance: 32.17 pF
+DCR: 1.22 ohm
+
+Cross Winding:
+Capacitance: 70.1 pF
+Q: 18.92
+
+
+Transformer B
+Test Freq: 100 kHz
+
+Primary:
+Turns: 24
+Inductance: 5.136 mH
+Q: 62.4
+ESR: 51.5 ohm
+Capacitance: 493.5 pF
+DCR: 0.31 ohm
+
+Secondary:
+Turns: 84
+Inductance: 59.70 mH
+Q: 73.7
+ESR: 506 ohm
+Capacitance: 42.5 pF 
+DCR: 1.12 ohm
+
+Cross Winding:
+Capacitance: 56.72 pF
+Q: 26.7

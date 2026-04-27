@@ -1,0 +1,147 @@
+(footprint "MS374-10CF-NS"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 1.5 -25.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "d1ca192d-d347-4397-a56c-7e8acd044148")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "MS374-10CF-NS"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "4cc62330-0289-4554-b25d-0ec9a10a70ba")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a0eaa775-422a-4f1a-8761-63ae5b9fec22")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2c33d1ae-9de9-4c58-abfe-d4e80a452351")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "bf4fb6ff-9f9f-4531-8538-f392a69985d0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd custom
+		(at 0 -1.25)
+		(size 1 1)
+		(layers "F.Cu" "F.Mask")
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_arc
+				(start 1.4 1.25)
+				(mid 0.410051 0.839949)
+				(end 0 -0.15)
+				(width 1.5)
+			)
+			(gr_line
+				(start 35.8 1.25)
+				(end 1.4 1.25)
+				(width 1.5)
+			)
+			(gr_arc
+				(start 37.2 -0.15)
+				(mid 36.789949 0.839949)
+				(end 35.8 1.25)
+				(width 1.5)
+			)
+			(gr_line
+				(start 0 -0.15)
+				(end 0 -21.05)
+				(width 1.5)
+			)
+			(gr_arc
+				(start 0 -21.05)
+				(mid 0.410051 -22.039949)
+				(end 1.4 -22.45)
+				(width 1.5)
+			)
+			(gr_line
+				(start 1.4 -22.45)
+				(end 35.8 -22.45)
+				(width 1.5)
+			)
+			(gr_arc
+				(start 35.8 -22.45)
+				(mid 36.789949 -22.039949)
+				(end 37.2 -21.05)
+				(width 1.5)
+			)
+			(gr_line
+				(start 37.2 -21.05)
+				(end 37.2 -0.15)
+				(width 1.5)
+			)
+			(gr_poly
+				(pts
+					(xy -0.5 -0.25) (xy -0.48097 -0.345671) (xy -0.426777 -0.426777) (xy -0.345671 -0.48097) (xy -0.25 -0.5)
+					(xy 0.25 -0.5) (xy 0.345671 -0.48097) (xy 0.426777 -0.426777) (xy 0.48097 -0.345671) (xy 0.5 -0.25)
+					(xy 0.5 0.25) (xy 0.48097 0.345671) (xy 0.426777 0.426777) (xy 0.345671 0.48097) (xy 0.25 0.5)
+					(xy -0.25 0.5) (xy -0.345671 0.48097) (xy -0.426777 0.426777) (xy -0.48097 0.345671) (xy -0.5 0.25)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "0c40ca30-bd47-48b1-a1a8-1eee77248de0")
+	)
+	(embedded_fonts no)
+	(model "${FYDPLIB}/rf_shield/ms374-10f-ns.stp"
+		(offset
+			(xyz 18.6 11.9 3.8)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -90)
+		)
+	)
+)

@@ -1,0 +1,141 @@
+(footprint "SparkGap-1kV"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "a2b9867f-2d5a-40ad-aae0-748582d12863")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "SparkGap-1kV"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "19607c44-5aa8-4e4a-976b-6b85341b7dbf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c96000e3-aa95-4e6d-a7ba-3cdac529bc02")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "30a76136-1cbc-4f92-8d11-2bfde1833243")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -0.7 -0.4)
+		(end 0.7 0.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Mask")
+		(uuid "6f02fcc4-794f-4545-8905-3642ba4549df")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "06ac2bd5-eecb-407b-b9c2-7b296a7fe8e1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd custom
+		(at -0.85 0)
+		(size 0.4 0.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 90)
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.2 -0.1) (xy -0.192388 -0.138268) (xy -0.170711 -0.170711) (xy -0.138268 -0.192388) (xy -0.1 -0.2)
+					(xy 0.1 -0.2) (xy 0.138268 -0.192388) (xy 0.170711 -0.170711) (xy 0.192388 -0.138268) (xy 0.2 -0.1)
+					(xy 0.2 0.1) (xy 0.192388 0.138268) (xy 0.170711 0.170711) (xy 0.138268 0.192388) (xy 0.1 0.2)
+					(xy -0.1 0.2) (xy -0.138268 0.192388) (xy -0.170711 0.170711) (xy -0.192388 0.138268) (xy -0.2 0.1)
+				)
+				(width 0)
+				(fill yes)
+			)
+			(gr_poly
+				(pts
+					(xy 0.7 0) (xy -0.3 -0.5) (xy -0.3 0.5)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "7a4ee906-0a5d-4759-97b2-d74d4f73ef4d")
+	)
+	(pad "2" smd custom
+		(at 0.85 0)
+		(size 0.399998 0.399998)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 90)
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.199999 -0.1) (xy -0.192387 -0.138268) (xy -0.17071 -0.170711) (xy -0.138267 -0.192388) (xy -0.099999 -0.2)
+					(xy 0.099999 -0.2) (xy 0.138267 -0.192388) (xy 0.17071 -0.170711) (xy 0.192387 -0.138268) (xy 0.199999 -0.1)
+					(xy 0.199999 0.1) (xy 0.192387 0.138268) (xy 0.17071 0.170711) (xy 0.138267 0.192388) (xy 0.099999 0.2)
+					(xy -0.099999 0.2) (xy -0.138267 0.192388) (xy -0.17071 0.170711) (xy -0.192387 0.138268) (xy -0.199999 0.1)
+				)
+				(width 0)
+				(fill yes)
+			)
+			(gr_poly
+				(pts
+					(xy -0.699999 0) (xy 0.300001 -0.5) (xy 0.300001 0.5)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "d4d17984-64c9-4fa6-8fec-680e4210ef9d")
+	)
+	(embedded_fonts no)
+)

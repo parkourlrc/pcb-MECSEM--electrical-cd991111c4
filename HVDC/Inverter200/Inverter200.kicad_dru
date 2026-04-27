@@ -1,0 +1,4 @@
+(version 1)
+(rule exempt_from_courtyard_overlap
+(condition "A.Reference == 'I1' || B.Reference == 'I1'")
+(constraint courtyard_clearance (min -100mm)))

@@ -1,0 +1,208 @@
+(footprint "IND-SMD_L13.2-W12.9"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "IND-SMD_L13.2-W12.9 footprint")
+	(tags "IND-SMD_L13.2-W12.9 footprint C554016")
+	(property "Reference" "REF**"
+		(at 0 -8.450038 0)
+		(layer "F.SilkS")
+		(uuid "380e8e4e-2fb5-4fe4-98a3-61dde7bd05a9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "IND-SMD_L13.2-W12.9"
+		(at 0 8.450038 0)
+		(layer "F.Fab")
+		(uuid "1127667d-2d10-455a-8642-290f31b3d8b0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3cefbffd-3731-4227-a009-4a3089fc86a8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "54d8e725-ced0-437c-be50-c9bb787a32b5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -6.600051 -6.450038)
+		(end 6.600051 -6.450013)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "19255197-845f-408d-b7e1-6e66f52d6359")
+	)
+	(fp_line
+		(start -6.600051 -2.73114)
+		(end -6.600051 -6.450038)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8e808f3c-2748-48e4-9836-7c01612edaac")
+	)
+	(fp_line
+		(start -6.600051 6.450013)
+		(end -6.600051 2.73114)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5783c2f9-0c00-49eb-a954-4de5d0bdad43")
+	)
+	(fp_line
+		(start 6.600051 -2.73114)
+		(end 6.600051 -6.450013)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "86a23ff9-93e9-4b6b-8219-0b19a124d92f")
+	)
+	(fp_line
+		(start 6.600051 6.450038)
+		(end -6.600051 6.450013)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7a7143f3-21b1-4248-a1d0-429d4c0d77b5")
+	)
+	(fp_line
+		(start 6.600051 6.450038)
+		(end 6.600051 2.73114)
+		(stroke
+			(width 0.254001)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c877442d-8f3a-4104-b459-9907efbe9d0c")
+	)
+	(fp_circle
+		(center -6.599949 6.450089)
+		(end -6.569977 6.450089)
+		(stroke
+			(width 0.059995)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "f11b794a-68ae-4392-b14d-670fd784408f")
+	)
+	(fp_rect
+		(start -7 -6.75)
+		(end 7 6.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "d02b36ae-da31-41b7-9cab-6b416dcaaf76")
+	)
+	(fp_text user "REF**"
+		(at 0 10.450038 0)
+		(layer "F.Fab")
+		(uuid "c0198573-4a98-48dd-b3fe-f6f8415fc5f6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -5.949962 0)
+		(size 3.3 5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1515151515)
+		(uuid "8d13d533-6299-42c5-805a-69341962f5ec")
+	)
+	(pad "2" smd roundrect
+		(at 5.949962 0)
+		(size 3.3 5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1515151515)
+		(uuid "140acbe8-2361-424f-9bb1-efa31714ddf2")
+	)
+	(zone
+		(net 0)
+		(net_name "")
+		(layers "F.Cu" "B.Cu" "In1.Cu")
+		(uuid "14f45983-f1ab-4835-b84e-298628bb8698")
+		(name "INDUCTOR_CLEARANCE")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(filled_areas_thickness no)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads not_allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+		)
+		(polygon
+			(pts
+				(xy -6.25 -6.1) (xy 6.25 -6.1) (xy 6.25 -2.75) (xy 4.1 -2.75) (xy 4.1 2.75) (xy 6.25 2.75) (xy 6.25 6.1)
+				(xy -6.25 6.1) (xy -6.25 2.75) (xy -4.1 2.75) (xy -4.1 -2.75) (xy -6.25 -2.75)
+			)
+		)
+	)
+	(embedded_fonts no)
+	(model "packages3d/IND-SMD_L13.2-W12.9.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

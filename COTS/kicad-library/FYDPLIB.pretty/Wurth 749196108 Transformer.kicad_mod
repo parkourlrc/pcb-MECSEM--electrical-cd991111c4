@@ -1,0 +1,164 @@
+(footprint "Wurth 749196108 Transformer"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "aa51e17c-6734-4086-a117-c7c8153aab58")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Wurth 749196108 Transformer"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "a08e30dd-6b6f-48ce-a00f-73c29fef2de6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.we-online.com/components/products/datasheet/749196108.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c99b7c69-1c09-4f4d-9c10-691dd6ea1b9d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "WE-FLEX HV Transformer"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "18befbe0-e8ac-455f-a888-91202bb62314")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -8 -6.5)
+		(end 8 6.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "5bfda8d8-afd9-4272-a0e4-685f1b2d79d1")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "eeb65951-eda1-4717-8300-0a91aeebfc3e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd oval
+		(at 6 5)
+		(size 3 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f0427ea5-4307-496b-88f3-5a5b45c7c4d0")
+	)
+	(pad "2" smd oval
+		(at 6 3)
+		(size 3 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "210d4c70-4538-48c6-9b76-70b4a2986e13")
+	)
+	(pad "3" smd oval
+		(at 6 1)
+		(size 3 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c0f81d3a-21e3-4106-95a6-13b7dbaef151")
+	)
+	(pad "4" smd oval
+		(at 6 -1)
+		(size 3 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0f04e2e9-bcea-4d5a-a093-5afc9db4c979")
+	)
+	(pad "5" smd oval
+		(at 6 -3)
+		(size 3 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "664cd3be-8ace-4297-b55a-d7f4d85c4155")
+	)
+	(pad "6" smd oval
+		(at 6 -5)
+		(size 3 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "9fa2e358-0e83-4909-bf19-7f06f92cfe85")
+	)
+	(pad "7" smd oval
+		(at -6 -5)
+		(size 3 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "c47e4c3b-9c57-4fdb-980c-8dcc91c50d7a")
+	)
+	(pad "8" smd oval
+		(at -6 -3)
+		(size 3 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ff7ce4a0-0593-435e-8aa0-6ab714057203")
+	)
+	(pad "9" smd oval
+		(at -6 -1)
+		(size 3 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "8c67debb-c119-4710-bc4c-27a61467b1d3")
+	)
+	(pad "10" smd oval
+		(at -6 1)
+		(size 3 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "e8262e6e-003d-4a0e-825d-4d71677bfb7e")
+	)
+	(pad "11" smd oval
+		(at -6 3)
+		(size 3 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "efad46a0-471b-498d-80cb-75a667d3bc52")
+	)
+	(pad "12" smd oval
+		(at -6 5)
+		(size 3 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1870cee0-0b70-4510-98cb-21af81d19ad3")
+	)
+	(embedded_fonts no)
+	(model "packages3d/WE-FLEXHV-ER11.stp"
+		(offset
+			(xyz 0 0 2.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -90)
+		)
+	)
+)
